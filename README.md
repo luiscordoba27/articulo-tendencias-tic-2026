@@ -1,5 +1,4 @@
-# articulo-tendencias-tic-2026
-Nuevas Tendencias TIC en la Educación y la Sociedad Digital
+# Nuevas Tendencias TIC en la Educación y la Sociedad Digital
 
 **Grupo:** Nexa Media  
 **Asignatura:** Diseño de Recursos multimedia  
@@ -16,7 +15,7 @@ El presente artículo analiza las principales tendencias emergentes de las Tecno
 
 El análisis plantea que la integración tecnológica debe estar acompañada de formación docente, infraestructura adecuada, principios éticos, protección de datos y estrategias de inclusión digital. La tecnología no debe sustituir al docente, sino fortalecer su capacidad para generar experiencias de aprendizaje significativas.
 
-**Palabras clave:** TIC, inteligencia artificial, aprendizaje adaptativo, realidad extendida, ciberseguridad, innovación educativa y sociedad digital..
+**Palabras clave:** TIC, inteligencia artificial, aprendizaje adaptativo, realidad extendida, ciberseguridad, innovación educativa y sociedad digital.
 
 
 ---
@@ -35,6 +34,10 @@ En 2026, la inteligencia artificial generativa, los sistemas de aprendizaje pers
 
 ## 3. Desarrollo Temático
 
+![Cuatro tendencias TIC: IA, aprendizaje adaptativo, realidad extendida y ciberseguridad](imagenes/tendencias.svg)
+
+*Figura 1. Elaboración propia (2026).*
+
 ### Planteamiento del problema
 
 Aunque las TIC ofrecen múltiples oportunidades para mejorar la educación, su incorporación no siempre se realiza de manera planificada, equitativa y pedagógicamente efectiva.
@@ -43,17 +46,17 @@ La falta de conectividad, la limitada disponibilidad de dispositivos tecnológic
 
 Además, el uso inadecuado de la inteligencia artificial puede generar dependencia tecnológica, desinformación y dificultades para el desarrollo del pensamiento crítico.
 
-Pregunta de investigación
+#### Pregunta de investigación
 
 ¿Cómo influyen las nuevas tendencias TIC en la transformación de los procesos educativos y en el desarrollo de una sociedad digital inclusiva, innovadora y segura?
 
-3. Objetivos
+### Objetivos
 
-Objetivo general
+#### Objetivo general
 
 Analizar el impacto de las nuevas tendencias TIC en la educación y la sociedad digital, considerando sus oportunidades, desafíos y aplicaciones pedagógicas.
 
-Objetivos específicos
+#### Objetivos específicos
 
 Identificar las principales tendencias tecnológicas emergentes en la educación.
 
@@ -65,7 +68,7 @@ Reconocer la importancia de la ciberseguridad y la ciudadanía digital.
 
 Proponer estrategias para la incorporación responsable de las TIC en la educación panameña.
 
-4. Metodología
+### Metodología
 
 La investigación se desarrolla mediante un enfoque cualitativo, de tipo documental y descriptivo, basado en la revisión y análisis de informes especializados y publicaciones de organismos internacionales como la UNESCO, la OCDE y la Unión Internacional de Telecomunicaciones.
 
@@ -73,9 +76,9 @@ El análisis se organiza en cuatro categorías: inteligencia artificial, aprendi
 
 No se presentan resultados de encuestas ni experimentos propios, puesto que el estudio corresponde a una revisión documental.
 
-5. Desarrollo temático
+### Tendencias emergentes
 
-5.1. Normalización de la inteligencia artificial en la educación
+#### 5.1. Normalización de la inteligencia artificial en la educación
 
 La inteligencia artificial permite desarrollar sistemas capaces de analizar información, reconocer patrones, generar contenidos y apoyar la resolución de problemas.
 
@@ -105,7 +108,7 @@ Ejemplo práctico: un docente de sexto grado puede utilizar inteligencia artific
 
 La inteligencia artificial debe funcionar como complemento de la labor docente y no como sustituto del razonamiento humano.
 
-5.2. Aprendizaje personalizado y adaptativo
+#### 5.2. Aprendizaje personalizado y adaptativo
 
 El aprendizaje adaptativo es una metodología apoyada en tecnologías capaces de ajustar los contenidos, las actividades y los niveles de dificultad según el desempeño y las necesidades de cada estudiante.
 
@@ -137,7 +140,7 @@ Ejemplo práctico: si un estudiante presenta dificultades para resolver division
 
 No obstante, la personalización tecnológica requiere supervisión docente para evitar interpretaciones incorrectas del desempeño estudiantil.
 
-5.3. Realidad extendida (XR)
+#### 5.3. Realidad extendida (XR)
 
 La realidad extendida es un concepto que integra tecnologías que combinan entornos físicos y digitales para generar experiencias interactivas e inmersivas.
 
@@ -167,7 +170,7 @@ Ejemplo práctico: durante una clase de Ciencias Naturales, los estudiantes pued
 
 Estas tecnologías pueden favorecer la comprensión de contenidos abstractos, aunque su efectividad depende del diseño de las actividades y de su integración con los objetivos curriculares.
 
-5.4. Ciberseguridad y ciudadanía digital
+#### 5.4. Ciberseguridad y ciudadanía digital
 
 La ciberseguridad comprende las prácticas, herramientas y procedimientos destinados a proteger los dispositivos, sistemas informáticos, redes y datos frente a amenazas digitales.
 
@@ -207,7 +210,7 @@ Promover el respeto y la responsabilidad en internet.
 
 La ciudadanía digital implica utilizar las tecnologías de manera ética, crítica, segura y responsable, reconociendo los derechos y deberes de las personas en los entornos digitales.
 
-5.5. Otras tendencias TIC emergentes
+#### 5.5. Otras tendencias TIC emergentes
 
 Además de las tecnologías anteriores, destacan otras innovaciones que contribuyen a la transformación educativa y social.
 
@@ -247,7 +250,7 @@ Blockchain
 
 Verificación de credenciales académicas digitales.
 
-6. Impacto de las TIC en la sociedad digital
+### Impacto de las TIC en la sociedad digital
 
 La transformación tecnológica no se limita al ámbito educativo. También influye en los sectores laborales, comerciales, sanitarios, culturales y sociales.
 
@@ -255,11 +258,11 @@ El desarrollo de una sociedad digital permite ampliar las posibilidades de comun
 
 Sin embargo, también genera nuevas desigualdades entre las personas que poseen acceso a recursos tecnológicos y aquellas que carecen de conectividad o competencias digitales.
 
-Según la Unión Internacional de Telecomunicaciones (2026), aproximadamente 6,300 millones de personas utilizan internet, lo que representa el 76 % de la población mundial. Este dato evidencia el avance de la conectividad, pero también la persistencia de una importante brecha digital.
+La Unión Internacional de Telecomunicaciones documenta el avance de la conectividad y la persistencia de una importante brecha digital. Las cifras actualizadas pueden consultarse en su portal de estadísticas.
 
 Por consiguiente, la transformación digital debe orientarse hacia la inclusión, la accesibilidad y la igualdad de oportunidades.
 
-7. Análisis crítico y discusión
+### Análisis crítico y discusión
 
 Las nuevas tendencias TIC representan una oportunidad para transformar la educación, pero su efectividad no depende únicamente de la disponibilidad de herramientas tecnológicas.
 
@@ -273,7 +276,7 @@ Asimismo, es necesario considerar los costos de implementación, la accesibilida
 
 El verdadero desafío no consiste solamente en digitalizar la educación, sino en utilizar la tecnología para mejorarla.
 
-8. Aplicación en el contexto educativo panameño
+### Aplicación en el contexto educativo panameño
 
 En Panamá, la incorporación de las TIC debe considerar las diferentes realidades de los centros educativos urbanos, rurales y comarcales.
 
@@ -320,6 +323,6 @@ UNESCO. (2024). AI competency framework for students. https://www.unesco.org/en/
 
 UNESCO. (2024). AI competency framework for teachers. https://www.unesco.org/en/articles/ai-competency-framework-teachers
 
-Unión Internacional de Telecomunicaciones. (2026). Measuring digital development: Facts and figures 2026. https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/
+Unión Internacional de Telecomunicaciones. (s. f.). *Statistics*. https://www.itu.int/itu-d/sites/statistics/
 
 UNESCO. (2023). *Guidance for generative AI in education and research*. UNESCO Publishing. https://unesdoc.unesco.org/ark:/48223/pf0000386693
